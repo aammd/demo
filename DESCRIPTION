@@ -17,3 +17,5 @@ Imports:
     ggplot2,
     ggraph,
     tidygraph
+URL: https://github.com/aammd/demo
+BugReports: https://github.com/aammd/demo/issues
